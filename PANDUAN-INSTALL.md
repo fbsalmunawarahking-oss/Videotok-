@@ -22,3 +22,19 @@
 
 ## Test app
 Telefon Android dengan USB debugging lebih ringan daripada emulator.
+
+## Three.js dan Blender
+
+Perlukan Node.js 20.19+ atau 22.12+, dan Python 3.13 (untuk pakej `bpy`, iaitu Blender sebagai modul Python).
+
+```bash
+npm install                      # Three.js dan Vite
+python3.13 -m venv .venv
+.venv/bin/pip install bpy==5.3.1 # Windows: .venv\Scripts\pip
+npm run model                    # Blender bina public/botol.glb
+npm run dev                      # buka alamat yang dipaparkan
+```
+
+Di Windows, jalankan `.venv\Scripts\python blender/buat_model.py` sebagai ganti `npm run model`.
+
+Kalau nak aplikasi Blender dengan antara muka (GUI), muat turun dari https://www.blender.org/download/.

@@ -1,0 +1,28 @@
+{
+  "name": "videotok-",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "model": ".venv/bin/python blender/buat_model.py",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fbsalmunawarahking-oss/Videotok-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fbsalmunawarahking-oss/Videotok-/issues"
+  },
+  "homepage": "https://github.com/fbsalmunawarahking-oss/Videotok-#readme",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "type": "module"
+}
