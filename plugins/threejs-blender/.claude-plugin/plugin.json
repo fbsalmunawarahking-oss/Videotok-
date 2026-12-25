@@ -1,0 +1,5 @@
+{
+  "name": "threejs-blender",
+  "version": "0.1.0",
+  "description": "Bina model 3D dengan Blender (bpy), eksport GLB dan paparkan dengan Three.js."
+}
